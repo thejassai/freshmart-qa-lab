@@ -1,0 +1,8 @@
+<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Whole Milk">
+  <path d="M78 50 L122 50 L122 124 C122 127 120 128 118 128 L82 128 C80 128 78 127 78 124 Z" fill="#f4f8fb"/>
+  <path d="M78 50 L100 36 L122 50 L122 64 L78 64 Z" fill="#dfe9f0"/>
+  <path d="M100 36 L122 50 L122 64 L100 64 Z" fill="#cad8e2"/>
+  <rect x="84" y="74" width="32" height="40" rx="4" fill="#3f7dc0"/>
+  <path d="M90 86 q10 -8 20 0 q-10 6 -20 0 Z" fill="#fff"/>
+  <text x="100" y="108" font-family="Arial" font-size="9" fill="#fff" text-anchor="middle" font-weight="bold">MILK</text>
+</svg>

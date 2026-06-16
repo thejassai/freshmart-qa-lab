@@ -1,0 +1,5 @@
+<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Croissant">
+  <path d="M52 96 C56 78 72 70 88 74 C84 64 92 56 102 58 C98 50 106 44 114 48 C128 54 132 74 122 88 C116 78 108 76 104 82 C112 88 114 100 106 106 C100 96 92 94 86 98 C92 106 90 116 80 116 C66 116 54 108 52 96 Z" fill="#dca964"/>
+  <path d="M62 94 C66 84 76 80 86 84 M90 80 C94 72 102 70 108 74 M70 104 C76 100 84 100 88 106" stroke="#b8814a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M52 96 C56 78 72 70 88 74 C82 80 76 90 80 116 C66 116 54 108 52 96 Z" fill="#e8be84" opacity="0.5"/>
+</svg>

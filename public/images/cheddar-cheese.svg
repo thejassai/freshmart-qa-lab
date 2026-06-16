@@ -1,0 +1,12 @@
+<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cheddar Cheese">
+  <path d="M52 96 L150 64 L150 92 L60 120 Z" fill="#e8a32a"/>
+  <path d="M52 96 L150 64 L60 88 Z" fill="#f4c046"/>
+  <path d="M60 88 L150 64 L150 92 L60 120 Z" fill="#e8a32a"/>
+  <g fill="#f4c046">
+    <circle cx="84" cy="98" r="6"/>
+    <circle cx="110" cy="90" r="5"/>
+    <circle cx="130" cy="80" r="4"/>
+    <circle cx="98" cy="108" r="4"/>
+  </g>
+  <circle cx="84" cy="80" r="4" fill="#d9941f" opacity="0.5"/>
+</svg>

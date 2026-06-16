@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# SQLite database (auto-created & seeded on first start)
+freshmart.db
+freshmart.db-wal
+freshmart.db-shm
+
+# Instructor-only answer key — intentionally NOT published (spoils the exercise)
+bugs/bug-answer-key.md
+
+# Maven build output
+test-automation/target/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp

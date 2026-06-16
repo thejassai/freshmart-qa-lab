@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — FreshMart</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div id="navbar"></div>
+  <div class="container">
+    <h1>Products</h1>
+
+    <div class="toolbar">
+      <input type="text" id="search-input" placeholder="Search products…">
+      <button type="button" id="search-btn">Search</button>
+
+      <select id="category-filter">
+        <option value="all">All Categories</option>
+        <option value="Fruits">Fruits</option>
+        <option value="Vegetables">Vegetables</option>
+        <option value="Dairy">Dairy</option>
+        <option value="Bakery">Bakery</option>
+      </select>
+
+      <select id="sort-select">
+        <option value="default">Sort by…</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+      </select>
+    </div>
+
+    <div class="product-grid" id="product-grid"></div>
+  </div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>

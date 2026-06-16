@@ -1,0 +1,12 @@
+<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bagel">
+  <circle cx="100" cy="82" r="44" fill="#d2a25a"/>
+  <circle cx="100" cy="78" r="44" fill="#e0b56e"/>
+  <circle cx="100" cy="78" r="14" fill="#f1f4f2"/>
+  <circle cx="100" cy="78" r="14" fill="none" stroke="#c79347" stroke-width="3"/>
+  <g fill="#9c6b2e">
+    <circle cx="78" cy="60" r="2"/><circle cx="120" cy="62" r="2"/>
+    <circle cx="128" cy="86" r="2"/><circle cx="74" cy="92" r="2"/>
+    <circle cx="100" cy="46" r="2"/><circle cx="92" cy="102" r="2"/>
+    <circle cx="116" cy="100" r="2"/>
+  </g>
+</svg>

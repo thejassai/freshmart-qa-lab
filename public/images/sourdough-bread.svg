@@ -1,0 +1,11 @@
+<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sourdough Bread">
+  <ellipse cx="100" cy="92" rx="56" ry="34" fill="#c98a4b"/>
+  <ellipse cx="100" cy="86" rx="56" ry="32" fill="#dca964"/>
+  <ellipse cx="84" cy="78" rx="22" ry="12" fill="#e8c187" opacity="0.6"/>
+  <g stroke="#a86f33" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M70 70 L82 96"/>
+    <path d="M90 64 L104 98"/>
+    <path d="M112 66 L124 96"/>
+    <path d="M132 74 L138 92"/>
+  </g>
+</svg>

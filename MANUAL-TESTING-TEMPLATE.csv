@@ -1,0 +1,18 @@
+TC_ID,Module,Test Title,Preconditions,Steps,Expected Result,Actual Result,Status,Severity,Priority,Bug ID,Notes
+TC_LOGIN_001,Login,Login with valid credentials,"A registered user account exists (e.g. jane@example.com / Password1)","1. Open /login.html
+2. Enter a valid registered email
+3. Enter the correct password
+4. Click Login","User is authenticated, a success message is shown, and the user is redirected to the products page. Navbar shows the Logout state.",,Not Run,,High,,Happy path
+TC_LOGIN_002,Login,Login with empty fields,App is running,"1. Open /login.html
+2. Leave Email and Password blank
+3. Click Login","A validation error ('Email and password are required') is shown and the user is NOT logged in.",,Not Run,,Medium,,Negative case
+TC_LOGIN_003,Login,Login with wrong password,"A registered user account exists","1. Open /login.html
+2. Enter a valid registered email
+3. Enter an incorrect password
+4. Click Login","An 'Invalid email or password' error is shown and the user is NOT logged in.",,Not Run,,High,,Negative case
+TC_LOGIN_004,Login,Login with unregistered email,App is running,"1. Open /login.html
+2. Enter an email that is not registered
+3. Enter any password
+4. Click Login","An 'Invalid email or password' error is shown and the user is NOT logged in.",,Not Run,,Medium,,Negative case
+TC_LOGIN_005,Login,Logout ends the session,"User is logged in","1. While logged in, locate the Logout control in the navbar
+2. Click Logout","The session ends, the user is returned to the login page, and the navbar shows the Login link again.",,Not Run,,Medium,,Session handling

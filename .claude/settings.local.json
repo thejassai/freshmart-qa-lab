@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm install 2>&1)",
+      "PowerShell($p = Start-Process node -ArgumentList \"server.js\" -PassThru -RedirectStandardOutput \"$env:TEMP\\\\fm-out.txt\" -RedirectStandardError \"$env:TEMP\\\\fm-err.txt\"; Start-Sleep -Seconds 3; \"---- STDOUT ----\"; Get-Content \"$env:TEMP\\\\fm-out.txt\"; \"---- STDERR ----\"; Get-Content \"$env:TEMP\\\\fm-err.txt\"; $global:fmpid = $p.Id; \"PID=$\\($p.Id\\)\")",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}

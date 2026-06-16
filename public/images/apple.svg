@@ -1,0 +1,7 @@
+<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Apple">
+  <path d="M100 38 C96 30 90 24 82 24" fill="none" stroke="#6d4c1b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M100 40 C112 30 128 30 134 42 C126 50 112 48 100 40 Z" fill="#5fa052"/>
+  <path d="M70 60 C70 42 92 40 100 52 C108 40 130 42 130 60 C138 92 116 128 100 128 C84 128 62 92 70 60 Z" fill="#e23b3b"/>
+  <path d="M100 52 C108 40 130 42 130 60 C136 86 122 116 106 124 C118 96 116 70 100 52 Z" fill="#c62f2f"/>
+  <ellipse cx="84" cy="74" rx="9" ry="14" fill="#ff7a6e" opacity="0.55"/>
+</svg>

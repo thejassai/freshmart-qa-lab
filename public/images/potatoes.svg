@@ -1,0 +1,13 @@
+<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Potatoes">
+  <ellipse cx="76" cy="98" rx="40" ry="28" fill="#c79a5b"/>
+  <ellipse cx="124" cy="70" rx="36" ry="26" fill="#d2a866"/>
+  <ellipse cx="116" cy="62" rx="16" ry="9" fill="#e0bd83" opacity="0.6"/>
+  <g fill="#a07b40">
+    <ellipse cx="64" cy="92" rx="3" ry="2"/>
+    <ellipse cx="86" cy="104" rx="3" ry="2"/>
+    <ellipse cx="100" cy="92" rx="3" ry="2"/>
+    <ellipse cx="132" cy="76" rx="3" ry="2"/>
+    <ellipse cx="118" cy="80" rx="3" ry="2"/>
+    <ellipse cx="140" cy="64" rx="3" ry="2"/>
+  </g>
+</svg>
